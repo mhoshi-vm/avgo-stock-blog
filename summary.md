@@ -1,4 +1,5 @@
 date,title,description,author,createdAt,tags,path
+2026-12-30,"AVGO stock will reach 410.0, 2026-12-30","With AVGO last printing 397.98 on 2026-12-29, I project a high of 410.0 and a low of 390.0 for the next session as the 390 shelf is tested.","mhoshi-vm","2026-12-30T13:00:00","avgo,broadcom,daily","blogs/2026/12/30.md"
 2026-12-29,"AVGO stock will reach 420.0, 2026-12-29","With AVGO last printing 404.12 on 2026-12-28, I project a high of 420.0 and a low of 398.0 for the next session as the 400 level is held.","mhoshi-vm","2026-12-29T13:00:00","avgo,broadcom,daily","blogs/2026/12/29.md"
 2026-12-28,"AVGO stock will reach 415.0, 2026-12-28","With AVGO last printing 398.38 on 2026-12-24, I project a high of 415.0 and a low of 393.0 for the next session as the 400 level is tested.","mhoshi-vm","2026-12-28T13:00:00","avgo,broadcom,daily","blogs/2026/12/28.md"
 2026-12-27,"AVGO stock will reach 412.0, 2026-12-27","With AVGO last printing 398.38 on 2026-12-24, I project a high of 412.0 and a low of 392.0 for the next session as the 400 level is tested.","mhoshi-vm","2026-12-27T13:00:00","avgo,broadcom,daily","blogs/2026/12/27.md"
